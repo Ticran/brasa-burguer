@@ -1,0 +1,43 @@
+/* Tailwind entry + design tokens only. All component styling lives in Tailwind classes. */
+@import "tailwindcss";
+
+@theme {
+  --color-hollin: #16110e;
+  --color-carbon: #211a16;
+  --color-tizon: #2e2520;
+  --color-brasa: #c4511c;
+  --color-llama: #ea8a3e;
+  --color-crema: #f1e4cb;
+  --color-ceniza: #8e8174;
+
+  --font-display: "Big Shoulders Display", Impact, sans-serif;
+  --font-sans: "Schibsted Grotesk", ui-sans-serif, system-ui, sans-serif;
+
+  --animate-rise: rise 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  --animate-plate: plate 1.2s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  --animate-marquee: marquee 38s linear infinite;
+  --animate-ember: ember 2.4s ease-in-out infinite;
+  --animate-bump: bump 0.45s ease-out;
+
+  @keyframes rise {
+    from { opacity: 0; transform: translateY(40px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes plate {
+    from { opacity: 0; transform: scale(1.08) rotate(-4deg); }
+    to { opacity: 1; transform: scale(1) rotate(0); }
+  }
+  @keyframes marquee {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+  @keyframes ember {
+    0%, 100% { opacity: 1; box-shadow: 0 0 0 0 rgb(234 138 62 / 0.6); }
+    50% { opacity: 0.7; box-shadow: 0 0 0 6px rgb(234 138 62 / 0); }
+  }
+  @keyframes bump {
+    0% { transform: scale(1); }
+    40% { transform: scale(1.25); }
+    100% { transform: scale(1); }
+  }
+}
